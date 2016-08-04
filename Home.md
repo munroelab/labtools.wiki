@@ -47,4 +47,7 @@ calibrations ConductivityCalibration -- calibration data for a given traverse
   - datetime
   - file location
 
+After reading about MongoDB for a bit, I want to try organizing this data as a document collection.  In this situation, each document corresponds to an 'experiment'.  That's it.  Trials, videos, calibrations, traverses belong to an experiment.  While there could be a collection of 'projects', for now we can just had a identifier to a project name.
+
+
 
