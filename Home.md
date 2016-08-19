@@ -49,5 +49,19 @@ calibrations ConductivityCalibration -- calibration data for a given traverse
 
 After reading about MongoDB for a bit, I want to try organizing this data as a document collection.  In this situation, each document corresponds to an 'experiment'.  That's it.  Trials, videos, calibrations, traverses belong to an experiment.  While there could be a collection of 'projects', for now we can just had a identifier to a project name.
 
+Density (salinity, temperature) vertical profile data.  
+
+1. Acquire profile  "./profile"
+2. Calibration
+3. Reports
+4. curve fitting
+5. Estimation of buoyancy frequency
+6. Depth
+7. Surface
+8. Horizontal Position
+9. date time
+10. Tank
+11. instrument
+12. solve mode decomposition
 
 
